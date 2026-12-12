@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T08:14:43.719Z",
+  "generatedAt": "2026-12-12T09:25:19.717Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 900,
@@ -10,25 +10,25 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 75,
+      "latencyMs": 30,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-12T08:14:43.315Z",
+      "checkedAt": "2026-12-12T09:25:19.440Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 324,
+      "latencyMs": 221,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-12T08:14:43.564Z",
+      "checkedAt": "2026-12-12T09:25:19.631Z",
       "name": "Public API"
     },
     {
       "id": "database",
       "status": "operational",
-      "latencyMs": 71,
+      "latencyMs": 36,
       "reason": null,
-      "checkedAt": "2026-12-12T08:14:43.622Z",
+      "checkedAt": "2026-12-12T09:25:19.598Z",
       "name": "Database"
     },
     {
@@ -36,40 +36,11 @@
       "status": "operational",
       "latencyMs": 66,
       "reason": null,
-      "checkedAt": "2026-12-12T08:14:43.617Z",
+      "checkedAt": "2026-12-12T09:25:19.629Z",
       "name": "Cache"
     }
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-10T08:33:19.955Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 77,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 2301,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "operational",
-          "latencyMs": 21,
-          "reason": null
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 68,
-          "reason": null
-        }
-      ]
-    },
     {
       "checkedAt": "2026-12-11T01:57:50.443Z",
       "components": [
@@ -147,6 +118,35 @@
           "id": "database",
           "status": "operational",
           "latencyMs": 71,
+          "reason": null
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 66,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-12T09:25:19.717Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 30,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 221,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "latencyMs": 36,
           "reason": null
         },
         {
@@ -2866,32 +2866,32 @@
         {
           "id": "website",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "api",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "database",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "cache",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         }
