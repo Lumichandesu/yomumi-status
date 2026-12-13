@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:56:27.696Z",
+  "generatedAt": "2026-12-13T01:30:39.226Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 900,
@@ -10,33 +10,33 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 94,
+      "latencyMs": 60,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-12T11:56:27.350Z",
+      "checkedAt": "2026-12-13T01:30:38.908Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 422,
+      "latencyMs": 364,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-12T11:56:27.678Z",
+      "checkedAt": "2026-12-13T01:30:39.212Z",
       "name": "Public API"
     },
     {
       "id": "database",
       "status": "operational",
-      "latencyMs": 5,
+      "latencyMs": 50,
       "reason": null,
-      "checkedAt": "2026-12-12T11:56:27.488Z",
+      "checkedAt": "2026-12-13T01:30:39.072Z",
       "name": "Database"
     },
     {
       "id": "cache",
       "status": "operational",
-      "latencyMs": 78,
+      "latencyMs": 83,
       "reason": null,
-      "checkedAt": "2026-12-12T11:56:27.560Z",
+      "checkedAt": "2026-12-13T01:30:39.105Z",
       "name": "Cache"
     }
   ],
@@ -211,6 +211,35 @@
           "id": "cache",
           "status": "operational",
           "latencyMs": 78,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-13T01:30:39.226Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 60,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 364,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "latencyMs": 50,
+          "reason": null
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 83,
           "reason": null
         }
       ]
@@ -2950,6 +2979,43 @@
           "status": "operational",
           "checks": 4,
           "passed": 4,
+          "failed": 0,
+          "unknown": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
           "failed": 0,
           "unknown": 0
         }
