@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T01:30:39.226Z",
+  "generatedAt": "2026-12-13T14:58:23.627Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 900,
@@ -10,66 +10,37 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 60,
+      "latencyMs": 194,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-13T01:30:38.908Z",
+      "checkedAt": "2026-12-13T14:58:21.646Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 364,
+      "latencyMs": 507,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-13T01:30:39.212Z",
+      "checkedAt": "2026-12-13T14:58:21.959Z",
       "name": "Public API"
     },
     {
       "id": "database",
-      "status": "operational",
-      "latencyMs": 50,
-      "reason": null,
-      "checkedAt": "2026-12-13T01:30:39.072Z",
+      "status": "degraded",
+      "latencyMs": 2002,
+      "reason": "The service check timed out.",
+      "checkedAt": "2026-12-13T14:58:23.521Z",
       "name": "Database"
     },
     {
       "id": "cache",
       "status": "operational",
-      "latencyMs": 83,
+      "latencyMs": 68,
       "reason": null,
-      "checkedAt": "2026-12-13T01:30:39.105Z",
+      "checkedAt": "2026-12-13T14:58:21.587Z",
       "name": "Cache"
     }
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-11T01:57:50.443Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 149,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 342,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "operational",
-          "latencyMs": 35,
-          "reason": null
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 66,
-          "reason": null
-        }
-      ]
-    },
     {
       "checkedAt": "2026-12-11T17:59:25.939Z",
       "components": [
@@ -240,6 +211,35 @@
           "id": "cache",
           "status": "operational",
           "latencyMs": 83,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-13T14:58:23.627Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 194,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 507,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "degraded",
+          "latencyMs": 2002,
+          "reason": "The service check timed out."
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 68,
           "reason": null
         }
       ]
@@ -2990,37 +2990,51 @@
         {
           "id": "website",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "api",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "database",
-          "status": "operational",
-          "checks": 1,
+          "status": "degraded",
+          "checks": 2,
           "passed": 1,
-          "failed": 0,
+          "failed": 1,
           "unknown": 0
         },
         {
           "id": "cache",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         }
       ]
     }
   ],
-  "incidents": []
+  "incidents": [
+    {
+      "id": "database-1797173903627",
+      "componentId": "database",
+      "title": "Database check failed",
+      "startedAt": "2026-12-13T14:58:23.627Z",
+      "resolvedAt": null,
+      "updates": [
+        {
+          "at": "2026-12-13T14:58:23.627Z",
+          "message": "The independent monitor observed a failed service check. This is an automated observation."
+        }
+      ]
+    }
+  ]
 }
