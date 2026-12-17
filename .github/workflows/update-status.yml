@@ -16,7 +16,7 @@ on:
       - '.github/workflows/update-status.yml'
   workflow_dispatch:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '7 * * * *'
 
 permissions:
   contents: read
