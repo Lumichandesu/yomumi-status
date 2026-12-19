@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T02:00:24.772Z",
+  "generatedAt": "2026-12-19T07:47:12.776Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 3600,
@@ -10,17 +10,17 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 188,
+      "latencyMs": 134,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-19T02:00:24.553Z",
+      "checkedAt": "2026-12-19T07:47:12.508Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 392,
+      "latencyMs": 386,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-19T02:00:24.757Z",
+      "checkedAt": "2026-12-19T07:47:12.760Z",
       "name": "Public API"
     },
     {
@@ -28,7 +28,7 @@
       "status": "operational",
       "latencyMs": 3,
       "reason": null,
-      "checkedAt": "2026-12-19T02:00:24.544Z",
+      "checkedAt": "2026-12-19T07:47:12.550Z",
       "name": "Database"
     },
     {
@@ -36,40 +36,11 @@
       "status": "operational",
       "latencyMs": 71,
       "reason": null,
-      "checkedAt": "2026-12-19T02:00:24.611Z",
+      "checkedAt": "2026-12-19T07:47:12.618Z",
       "name": "Cache"
     }
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-17T06:42:11.091Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 26,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 288,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "operational",
-          "latencyMs": 1159,
-          "reason": null
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 74,
-          "reason": null
-        }
-      ]
-    },
     {
       "checkedAt": "2026-12-17T13:50:48.827Z",
       "components": [
@@ -257,6 +228,35 @@
           "id": "api",
           "status": "operational",
           "latencyMs": 392,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "latencyMs": 3,
+          "reason": null
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 71,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-19T07:47:12.776Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 134,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 386,
           "reason": "Service check passed; public access could not be tested by the external monitor."
         },
         {
@@ -3241,32 +3241,32 @@
         {
           "id": "website",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "api",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "database",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "cache",
           "status": "operational",
-          "checks": 1,
-          "passed": 1,
+          "checks": 2,
+          "passed": 2,
           "failed": 0,
           "unknown": 0
         }
