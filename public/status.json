@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T18:48:52.358Z",
+  "generatedAt": "2026-12-19T02:00:24.772Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 3600,
@@ -10,95 +10,37 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 254,
+      "latencyMs": 188,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-18T18:48:52.132Z",
+      "checkedAt": "2026-12-19T02:00:24.553Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 464,
+      "latencyMs": 392,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-18T18:48:52.342Z",
+      "checkedAt": "2026-12-19T02:00:24.757Z",
       "name": "Public API"
     },
     {
       "id": "database",
       "status": "operational",
-      "latencyMs": 4,
+      "latencyMs": 3,
       "reason": null,
-      "checkedAt": "2026-12-18T18:48:52.042Z",
+      "checkedAt": "2026-12-19T02:00:24.544Z",
       "name": "Database"
     },
     {
       "id": "cache",
       "status": "operational",
-      "latencyMs": 68,
+      "latencyMs": 71,
       "reason": null,
-      "checkedAt": "2026-12-18T18:48:52.106Z",
+      "checkedAt": "2026-12-19T02:00:24.611Z",
       "name": "Cache"
     }
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-16T18:52:16.908Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 172,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 461,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "operational",
-          "latencyMs": 1654,
-          "reason": null
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 77,
-          "reason": null
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-12-17T00:39:56.288Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 159,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 475,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "operational",
-          "latencyMs": 679,
-          "reason": null
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 67,
-          "reason": null
-        }
-      ]
-    },
     {
       "checkedAt": "2026-12-17T06:42:11.091Z",
       "components": [
@@ -298,6 +240,35 @@
           "id": "cache",
           "status": "operational",
           "latencyMs": 68,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-19T02:00:24.772Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 188,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 392,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "latencyMs": 3,
+          "reason": null
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 71,
           "reason": null
         }
       ]
@@ -3259,6 +3230,43 @@
           "status": "operational",
           "checks": 4,
           "passed": 4,
+          "failed": 0,
+          "unknown": 0
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "database",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
+          "failed": 0,
+          "unknown": 0
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "checks": 1,
+          "passed": 1,
           "failed": 0,
           "unknown": 0
         }
