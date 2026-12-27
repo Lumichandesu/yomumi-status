@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T08:42:25.273Z",
+  "generatedAt": "2026-12-27T16:03:04.864Z",
   "monitor": {
     "startedAt": "2026-09-30T08:11:27.183Z",
     "intervalSeconds": 3600,
@@ -10,17 +10,17 @@
     {
       "id": "website",
       "status": "operational",
-      "latencyMs": 70,
+      "latencyMs": 122,
       "reason": "Internal website check passed.",
-      "checkedAt": "2026-12-27T08:42:25.001Z",
+      "checkedAt": "2026-12-27T16:03:04.651Z",
       "name": "Website"
     },
     {
       "id": "api",
       "status": "operational",
-      "latencyMs": 323,
+      "latencyMs": 318,
       "reason": "Service check passed; public access could not be tested by the external monitor.",
-      "checkedAt": "2026-12-27T08:42:25.254Z",
+      "checkedAt": "2026-12-27T16:03:04.847Z",
       "name": "Public API"
     },
     {
@@ -28,48 +28,19 @@
       "status": "unknown",
       "latencyMs": null,
       "reason": "The response did not contain a valid service observation.",
-      "checkedAt": "2026-12-27T08:42:25.273Z",
+      "checkedAt": "2026-12-27T16:03:04.864Z",
       "name": "Database"
     },
     {
       "id": "cache",
       "status": "operational",
-      "latencyMs": 72,
+      "latencyMs": 79,
       "reason": null,
-      "checkedAt": "2026-12-27T08:42:25.141Z",
+      "checkedAt": "2026-12-27T16:03:04.676Z",
       "name": "Cache"
     }
   ],
   "history": [
-    {
-      "checkedAt": "2026-12-25T13:35:02.380Z",
-      "components": [
-        {
-          "id": "website",
-          "status": "operational",
-          "latencyMs": 139,
-          "reason": "Internal website check passed."
-        },
-        {
-          "id": "api",
-          "status": "operational",
-          "latencyMs": 322,
-          "reason": "Service check passed; public access could not be tested by the external monitor."
-        },
-        {
-          "id": "database",
-          "status": "unknown",
-          "latencyMs": null,
-          "reason": "The response did not contain a valid service observation."
-        },
-        {
-          "id": "cache",
-          "status": "operational",
-          "latencyMs": 66,
-          "reason": null
-        }
-      ]
-    },
     {
       "checkedAt": "2026-12-25T19:45:12.300Z",
       "components": [
@@ -298,6 +269,35 @@
           "id": "cache",
           "status": "operational",
           "latencyMs": 72,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "checkedAt": "2026-12-27T16:03:04.864Z",
+      "components": [
+        {
+          "id": "website",
+          "status": "operational",
+          "latencyMs": 122,
+          "reason": "Internal website check passed."
+        },
+        {
+          "id": "api",
+          "status": "operational",
+          "latencyMs": 318,
+          "reason": "Service check passed; public access could not be tested by the external monitor."
+        },
+        {
+          "id": "database",
+          "status": "unknown",
+          "latencyMs": null,
+          "reason": "The response did not contain a valid service observation."
+        },
+        {
+          "id": "cache",
+          "status": "operational",
+          "latencyMs": 79,
           "reason": null
         }
       ]
@@ -3566,32 +3566,32 @@
         {
           "id": "website",
           "status": "operational",
-          "checks": 2,
-          "passed": 2,
+          "checks": 3,
+          "passed": 3,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "api",
           "status": "operational",
-          "checks": 2,
-          "passed": 2,
+          "checks": 3,
+          "passed": 3,
           "failed": 0,
           "unknown": 0
         },
         {
           "id": "database",
           "status": "unknown",
-          "checks": 2,
+          "checks": 3,
           "passed": 0,
           "failed": 0,
-          "unknown": 2
+          "unknown": 3
         },
         {
           "id": "cache",
           "status": "operational",
-          "checks": 2,
-          "passed": 2,
+          "checks": 3,
+          "passed": 3,
           "failed": 0,
           "unknown": 0
         }
